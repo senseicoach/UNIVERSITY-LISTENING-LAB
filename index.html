@@ -407,8 +407,8 @@ function renderHome() {
   const nDlg = ALL.filter(s => s.kind === "dialogue").length;
   $("#view").innerHTML = `<section>
     <div class="hero">
-      <h2>Hear how professors really talk</h2>
-      <p>Eighty-seven short scenes from Canadian university life: a professor explaining an assignment, a student asking about a grade, a nursing team planning a presentation. You'll hear the phrases professors actually use, like “develop this,” “be more specific,” and “that's too general,” at a natural pace.</p>
+      <h2>Hear how professors talk in class</h2>
+      <p>Eighty-seven short scenes from Canadian university life: a professor explaining an assignment, a student asking about a grade, a nursing team planning a presentation. You'll hear the phrases professors use most, like “develop this,” “be more specific,” and “that's too general,” at a natural pace.</p>
       <p>${ALL.filter(s => s.kind === "lecture").length} scripts are short lectures. ${nDlg} are conversations, with a different voice for the professor and the student.</p>
       <div class="exchange dlg" translate="no" data-part="1">
         <div class="turn S"><div class="who">Student</div><div class="say">When you say we should “discuss the implications,” I'm not sure what you mean.</div></div>
